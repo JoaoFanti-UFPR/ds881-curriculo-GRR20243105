@@ -2,12 +2,10 @@ FROM node:20-alpine
 
 WORKDIR /app
 
-COPY package*.json ./
-
-RUN npm install
+RUN npm install -g browser-sync
 
 COPY . .
 
 EXPOSE 3000 3001
 
-CMD ["browser-sync", "start", "--server", "--files", "*.html, *.css", "--no-open", "--host", "0.0.0.0"]
+CMD ["npx", "browser-sync", "start", "--server", "--files", "*.html, *.css", "--no-open", "--host", "0.0.0.0"]
