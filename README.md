@@ -1,6 +1,6 @@
 # Projeto Individual: Currículo Online DS881
 
-Link para o GitHub Pages: pageshttps://joaofanti-ufpr.github.io/ds881-curriculo-GRR20243105/
+Link para o GitHub Pages: https://joaofanti-ufpr.github.io/ds881-curriculo-GRR20243105/
 
 ## Instruções para execução
 
